@@ -1,0 +1,335 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A complete reference of HTML topics">
+  <meta name="author" content="Your Name">
+  <title>HTML: All Topics in One Page</title>
+</head>
+
+<body>
+
+<header>
+  <h1>HTML: All Topics in One Page</h1>
+  <p>A single file demonstrating the main building blocks of HTML5.</p>
+  <nav>
+    <a href="#text">Text</a> |
+    <a href="#links">Links</a> |
+    <a href="#media">Media</a> |
+    <a href="#lists">Lists</a> |
+    <a href="#tables">Tables</a> |
+    <a href="#forms">Forms</a> |
+    <a href="#semantic">Semantic</a> |
+    <a href="#embed">Embed</a> |
+    <a href="#more">More</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- TEXT -->
+  <section id="text">
+    <h2>Text and Formatting</h2>
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 5</h5>
+    <h6>Heading 6</h6>
+
+    <p>A paragraph with <strong>strong</strong>, <em>emphasis</em>, <b>bold</b>, <i>italic</i>,
+       <u>underline</u>, <mark>highlight</mark>, <small>small</small>, <del>deleted</del>,
+       <ins>inserted</ins>, H<sub>2</sub>O, x<sup>2</sup>,
+       <abbr title="HyperText Markup Language">HTML</abbr>,
+       <code>inline code</code>, <kbd>Ctrl</kbd>+<kbd>C</kbd>, <samp>sample output</samp>,
+       <var>variable</var>, <q>short quote</q>, <cite>Citation title</cite>,
+       and <time datetime="2026-11-27">27 November 2026</time>.</p>
+
+    <blockquote cite="https://example.com">A block quotation of longer text.</blockquote>
+
+    <pre>Preformatted text
+    keeps   spaces
+      and line breaks.</pre>
+
+    <address>Contact: <a href="mailto:hello@example.com">hello@example.com</a></address>
+
+    <p>Line break<br>inside a paragraph.</p>
+    <hr>
+    <p>Entities: &lt; &gt; &amp; &quot; &copy; &reg; &nbsp; &euro; &hearts;</p>
+    <!-- This is an HTML comment -->
+  </section>
+
+  <!-- LINKS -->
+  <section id="links">
+    <h2>Links</h2>
+    <ul>
+      <li><a href="https://example.com">External link</a></li>
+      <li><a href="https://example.com" target="_blank" rel="noopener noreferrer">Opens in new tab</a></li>
+      <li><a href="#text">Jump to a section (anchor)</a></li>
+      <li><a href="page.html">Relative link to another page</a></li>
+      <li><a href="mailto:hello@example.com">Email link</a></li>
+      <li><a href="tel:+911234567890">Phone link</a></li>
+      <li><a href="file.pdf" download>Download link</a></li>
+    </ul>
+  </section>
+
+  <!-- MEDIA -->
+  <section id="media">
+    <h2>Images, Audio and Video</h2>
+
+    <figure>
+      <img src="image.jpg" alt="Description of the image" width="300" height="200" loading="lazy">
+      <figcaption>An image with a caption (figure and figcaption).</figcaption>
+    </figure>
+
+    <picture>
+      <source media="(min-width: 800px)" srcset="large.jpg">
+      <img src="small.jpg" alt="Responsive image using picture element">
+    </picture>
+
+    <p>
+      <audio controls src="sound.mp3">Your browser does not support audio.</audio>
+    </p>
+
+    <p>
+      <video controls width="320" poster="poster.jpg">
+        <source src="movie.mp4" type="video/mp4">
+        <track kind="subtitles" src="subs.vtt" srclang="en" label="English">
+        Your browser does not support video.
+      </video>
+    </p>
+
+    <svg width="120" height="60" role="img" aria-label="Inline SVG shapes">
+      <circle cx="30" cy="30" r="25" fill="orange"/>
+      <rect x="65" y="10" width="45" height="40" fill="green"/>
+    </svg>
+
+    <canvas id="myCanvas" width="120" height="60"></canvas>
+
+    <map name="shapes">
+      <area shape="rect" coords="0,0,60,60" href="#text" alt="Text section">
+    </map>
+  </section>
+
+  <!-- LISTS -->
+  <section id="lists">
+    <h2>Lists</h2>
+
+    <h3>Unordered</h3>
+    <ul>
+      <li>Apple</li>
+      <li>Banana
+        <ul><li>Nested item</li></ul>
+      </li>
+      <li>Cherry</li>
+    </ul>
+
+    <h3>Ordered</h3>
+    <ol type="1" start="1">
+      <li>First</li>
+      <li>Second</li>
+      <li>Third</li>
+    </ol>
+
+    <h3>Description list</h3>
+    <dl>
+      <dt>HTML</dt><dd>Structure of a web page.</dd>
+      <dt>CSS</dt><dd>Styling of a web page.</dd>
+    </dl>
+  </section>
+
+  <!-- TABLES -->
+  <section id="tables">
+    <h2>Tables</h2>
+    <table border="1" cellpadding="6">
+      <caption>Student marks</caption>
+      <colgroup>
+        <col><col><col>
+      </colgroup>
+      <thead>
+        <tr><th scope="col">Name</th><th scope="col">Subject</th><th scope="col">Marks</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Asha</td><td>Maths</td><td>92</td></tr>
+        <tr><td>Ravi</td><td>Science</td><td>85</td></tr>
+        <tr><td colspan="2">Merged cells (colspan)</td><td>--</td></tr>
+        <tr><td rowspan="2">Merged rows (rowspan)</td><td>English</td><td>78</td></tr>
+        <tr><td>History</td><td>81</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><td colspan="2">Average</td><td>84</td></tr>
+      </tfoot>
+    </table>
+  </section>
+
+  <!-- FORMS -->
+  <section id="forms">
+    <h2>Forms</h2>
+    <form action="/submit" method="post" enctype="multipart/form-data">
+      <fieldset>
+        <legend>Sign-up form</legend>
+
+        <p><label for="name">Name</label><br>
+        <input type="text" id="name" name="name" placeholder="Your name" required></p>
+
+        <p><label for="email">Email</label><br>
+        <input type="email" id="email" name="email" required></p>
+
+        <p><label for="pw">Password</label><br>
+        <input type="password" id="pw" name="pw" minlength="8"></p>
+
+        <p><label for="age">Age</label><br>
+        <input type="number" id="age" name="age" min="1" max="120"></p>
+
+        <p><label for="phone">Phone</label><br>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}"></p>
+
+        <p><label for="dob">Date of birth</label><br>
+        <input type="date" id="dob" name="dob"></p>
+
+        <p><label for="time">Time</label><br>
+        <input type="time" id="time" name="time"></p>
+
+        <p><label for="month">Month</label><br>
+        <input type="month" id="month" name="month"></p>
+
+        <p><label for="dt">Date and time</label><br>
+        <input type="datetime-local" id="dt" name="dt"></p>
+
+        <p><label for="col">Favorite color</label><br>
+        <input type="color" id="col" name="col" value="#1f6f5c"></p>
+
+        <p><label for="rng">Range</label><br>
+        <input type="range" id="rng" name="rng" min="0" max="10"></p>
+
+        <p><label for="file">Upload file</label><br>
+        <input type="file" id="file" name="file"></p>
+
+        <p><label for="web">Website</label><br>
+        <input type="url" id="web" name="web"></p>
+
+        <p><label for="srch">Search</label><br>
+        <input type="search" id="srch" name="srch" list="langs"></p>
+        <datalist id="langs">
+          <option value="HTML">
+          <option value="CSS">
+          <option value="JavaScript">
+        </datalist>
+
+        <p>Gender:
+          <label><input type="radio" name="g" value="f"> Female</label>
+          <label><input type="radio" name="g" value="m"> Male</label>
+        </p>
+
+        <p>Hobbies:
+          <label><input type="checkbox" name="hobby" value="read"> Reading</label>
+          <label><input type="checkbox" name="hobby" value="music" checked> Music</label>
+        </p>
+
+        <p><label for="country">Country</label><br>
+        <select id="country" name="country">
+          <optgroup label="Asia">
+            <option>India</option>
+            <option>Japan</option>
+          </optgroup>
+          <optgroup label="Europe">
+            <option>France</option>
+            <option>Spain</option>
+          </optgroup>
+        </select></p>
+
+        <p><label for="skills">Skills (multiple)</label><br>
+        <select id="skills" name="skills" multiple size="3">
+          <option>HTML</option>
+          <option>CSS</option>
+          <option>JavaScript</option>
+        </select></p>
+
+        <p><label for="msg">Message</label><br>
+        <textarea id="msg" name="msg" rows="4" cols="30"></textarea></p>
+
+        <input type="hidden" name="token" value="abc123">
+
+        <p>
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+          <button type="button">Plain button</button>
+          <input type="submit" value="Input submit">
+        </p>
+
+        <output name="result">Output element</output>
+      </fieldset>
+    </form>
+
+    <p>Progress: <progress value="60" max="100">60%</progress></p>
+    <p>Meter: <meter value="0.7">70%</meter></p>
+  </section>
+
+  <!-- SEMANTIC -->
+  <section id="semantic">
+    <h2>Semantic Elements</h2>
+
+    <article>
+      <header><h3>Article title</h3></header>
+      <p>An article is self-contained content such as a blog post or news story.</p>
+      <footer>Written by the author.</footer>
+    </article>
+
+    <aside>
+      <p>An aside holds side content related to the main content.</p>
+    </aside>
+
+    <details>
+      <summary>Click to expand (details and summary)</summary>
+      <p>Hidden content revealed on click.</p>
+    </details>
+
+    <dialog open>
+      <p>This is a dialog element (open attribute shows it).</p>
+    </dialog>
+  </section>
+
+  <!-- EMBED -->
+  <section id="embed">
+    <h2>Embedding Other Content</h2>
+    <iframe src="about:blank" title="Example iframe" width="300" height="80"></iframe>
+    <br>
+    <object data="file.pdf" type="application/pdf" width="300" height="100"></object>
+    <br>
+    <embed src="file.pdf" type="application/pdf" width="300" height="100">
+    <noscript>JavaScript is disabled in your browser.</noscript>
+    <template id="tpl">
+      <p>Template content is not rendered until used by script.</p>
+    </template>
+  </section>
+
+  <!-- MORE -->
+  <section id="more">
+    <h2>Attributes, Grouping and Accessibility</h2>
+
+    <div id="unique" class="box" data-role="demo" title="Tooltip text" tabindex="0" contenteditable="true" spellcheck="true">
+      A div with global attributes: id, class, data-*, title, tabindex, contenteditable.
+    </div>
+
+    <p>Use <span>span</span> for inline grouping and <code>div</code> for block grouping.</p>
+    <p lang="fr" dir="ltr">Bonjour le monde (lang and dir attributes).</p>
+    <p hidden>This paragraph is hidden.</p>
+    <p>
+      <ruby>漢<rp>(</rp><rt>kan</rt><rp>)</rp></ruby> ruby annotation,
+      long<wbr>word<wbr>break,
+      <bdo dir="rtl">reversed text</bdo>.
+    </p>
+    <p>Accessibility: use alt text, labels, landmarks, <code>aria-*</code> attributes and a logical heading order.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 HTML Reference. Built with HTML5.</p>
+</footer>
+
+</body>
+</html>
